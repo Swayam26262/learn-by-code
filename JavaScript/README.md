@@ -13,6 +13,11 @@ Read them in order. Each file builds on the ones before it.
 | 07 | [Prototypes & inheritance](07-prototypes-and-inheritance.js) | Missing property? Walk up the prototype chain |
 | 08 | [Debounce & throttle](08-debounce-and-throttle.js) | Debounce waits for a pause; throttle keeps a steady pace |
 | 09 | [Memory management & GC](09-memory-management-and-gc.js) | Unreachable = garbage; a leak is reachable but useless |
+| 10 | [Polyfills](10-polyfills.js) | Write your own map, filter, reduce, bind, call, apply, Promise.all |
+| 11 | [Currying](11-currying.js) | f(a, b, c) becomes f(a)(b)(c); closures remember the args so far |
+| 12 | [Shallow vs deep copy](12-shallow-vs-deep-copy.js) | Spread copies the top level only; structuredClone copies everything |
+| 13 | [Type coercion & == vs ===](13-type-coercion-and-equality.js) | == converts types before comparing; === never does |
+| 14 | [Generators & iterators](14-generators-and-iterators.js) | function* pauses at yield; anything with Symbol.iterator works with for...of |
 
 Run any file:
 
