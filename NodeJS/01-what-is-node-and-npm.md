@@ -1,5 +1,7 @@
 # Day 1: What Node.js Is + npm
 
+![Day 1 cheat sheet](sketches/01-what-is-node-and-npm.svg)
+
 ## 1. What is Node.js?
 
 Node.js lets you run JavaScript **outside the browser** (on your laptop, on a server).

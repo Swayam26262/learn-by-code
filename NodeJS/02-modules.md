@@ -1,5 +1,7 @@
 # Day 2: Modules (CommonJS + ES Modules)
 
+![Day 2 cheat sheet](sketches/02-modules.svg)
+
 Runnable code for this day is in [examples/02-modules/](examples/02-modules/).
 
 ## 1. What is a module?
